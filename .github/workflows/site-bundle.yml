@@ -1,0 +1,57 @@
+name: Build article pages
+
+# Articles live as plain text in content/*.txt. On every change, scripts/build.py
+# rebuilds articles/*.html, articles/index.html, sitemap.xml and .github/covers.txt,
+# and any missing cover image is downloaded to articles/img/<slug>.jpg.
+# .github/bundle.json (optional) holds {"files": {"path": "content"}} to add
+# several files in one commit; it is unpacked first and then removed.
+
+on:
+  push:
+    paths:
+      - ".github/bundle.json"
+      - "content/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write bundled files
+        run: |
+          if [ -f .github/bundle.json ]; then
+            python3 - <<'PY'
+          import json, os
+          b = json.load(open(".github/bundle.json", encoding="utf-8"))
+          for path, content in b["files"].items():
+              assert not path.startswith(("/", ".git/")) and ".." not in path
+              os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+              open(path, "w", encoding="utf-8", newline="\n").write(content)
+              print("wrote", path)
+          PY
+            git rm -q .github/bundle.json
+          fi
+      - name: Build pages
+        run: python3 scripts/build.py
+      - name: Download missing covers
+        run: |
+          [ -f .github/covers.txt ] || exit 0
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+          mkdir -p articles/img
+          while read -r slug url; do
+            [ -z "$slug" ] && continue
+            out="articles/img/$slug.jpg"
+            [ -f "$out" ] && continue
+            curl -sSL --fail -A "Mozilla/5.0" -o /tmp/cover "$url"
+            convert /tmp/cover -strip -resize '1280x>' -quality 85 "$out"
+            echo "saved $out"
+          done < .github/covers.txt
+      - name: Commit
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Rebuild article pages
