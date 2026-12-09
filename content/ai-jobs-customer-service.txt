@@ -1,0 +1,30 @@
+title: Stop asking whether AI will take our jobs. Ask which work it should take.
+date: 2026-12-02
+slug: ai-jobs-customer-service
+url: https://www.linkedin.com/pulse/stop-asking-whether-ai-take-our-jobs-ask-which-work-should-boujtat-xlape/
+cover: https://media.licdn.com/dms/image/v2/D4E12AQGGq0Vtq4gA3Q/article-cover_image-shrink_720_1280/B4EaI25JDaK0AQ-/0/1796217278971?e=1798675200&v=beta&t=_Fv6px-QcnnfhnK37NqU_HUvmeluMJsIdG0lZHTSEro
+summary: Fear is often the real reason AI projects stall. The job moves from handling volume to handling value, and leaders owe their people a real path to the specialist roles that grow.
+keywords: AI in customer service, automation, contact centre jobs, support maturity model
+---
+p: A month ago I asked whether talking to a human should be a customer right. The discussion that followed kept coming back to a different question, one people rarely ask out loud: what happens to my job?
+p: It's a fair question. I started my career on the front line in Belgian telecoms, answering clients one call at a time. If someone had told me then that a machine would soon do my work, I would not have heard "efficiency". I would have heard "you are next".
+p: That fear is often the real reason AI projects stall. Not the technology, not the budget, but the people asked to adopt it, quietly wondering whether they are building their own replacement.
+h2: Where the replacement story comes from
+p: Too many business cases open with a headcount line. When the first slide counts the people you can remove, everyone in the room reads it the same way, and they act accordingly.
+p: The same thing happens on the client side. When service is treated as a cost to cut, the bot becomes a wall between the client and the company. When it is treated as an investment, the bot takes the routine and people take what really matters.
+h2: The human is not going away
+p: Clients still want to reach a person when it matters, and regulators are starting to listen. The idea that customers should always be able to reach a human is gaining ground in Europe, and I would not be surprised to see it become a standard expectation, or even a right, in more countries. Organisations that design their service around that now will be ahead when it comes.
+h2: So the job will change, not disappear
+p: The easy, repetitive tasks will increasingly be handled by AI: the password reset, the order status, the copy of an invoice. Nobody joined customer service to copy reference numbers between three screens.
+p: What remains, and grows, is the work that matters most from the client's point of view: the complex case nobody else could solve, the client who is anxious or angry, the problem that crosses three departments, the judgement call the rules did not anticipate. That is where people can specialise, build real expertise and add value the client actually feels.
+p: Let's be honest: some roles will shrink. Leaders owe their people a real path to the specialist roles that grow, not a reassuring slide. Done well, this moves the job from handling volume to handling value, and that is good for clients and for the people who serve them.
+h2: What I have seen in practice
+p: In the global service organisations I've led, more than 600 people across 26 locations on five continents, supporting more than 800 products, self service and automation helped absorb strong growth while satisfaction kept rising. Automation did not replace the teams. It freed them.
+p: What made it work was the order. I designed a simple maturity model: new work starts complex, becomes standard, then mastered, and only then is it automated. You don't automate what your people have not yet mastered. If you do, you move the confusion into a bot, and then back to a human, without context.
+p: AI also helped us listen. We built a way to hear the clients who never answer surveys, using speech and text analytics on recorded interactions. It didn't replace a single conversation. It made thousands of them audible to the people who make decisions.
+h2: Three things leaders can do about the fear
+ol: Start the business case with the client's problem, not the headcount line.
+ol: Know the work before you redesign it. I had every manager and leader in my organisation spend 30 days in client facing support, starting with myself. You cannot decide what to automate from a dashboard alone.
+ol: Show people where their role is going. Specialisation, expertise and the cases that really matter are a future people can buy into. Silence is not.
+p: AI will not decide whether customer service becomes more human or less. Leaders will.
+p: How is the role of the support professional evolving in your team?

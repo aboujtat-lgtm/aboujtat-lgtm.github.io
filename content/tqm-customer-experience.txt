@@ -1,0 +1,34 @@
+title: TQM isn't old fashioned. It's what customer experience forgot.
+date: 2026-10-07
+slug: tqm-customer-experience
+url: https://www.linkedin.com/pulse/tqm-isnt-old-fashioned-its-what-customer-experience-forgot-boujtat-7tgec/
+cover: https://media.licdn.com/dms/image/v2/D5612AQGV2mQ96mUgSQ/article-cover_image-shrink_720_1280/B56aEVzJwyIsAQ-/0/1791367095650?e=1798675200&v=beta&t=FoDDm0t_BlDQQ5Yz80MceNwKoC52T55ovD7lqmHL6B8
+summary: One indicator for everyone, a front line with real leverage, and a reminder that B2B clients have emotions too.
+keywords: Total Quality Management, customer experience, customer satisfaction, priority model
+---
+p: This week I read a post by Horst Remes in which Luc Welter, who heads Customer Experience at POST Luxembourg, explained how they chose where to start. Every initiative had to pass three tests: reach many customers, bring a significant improvement, and touch a moment in the customer's life where emotion is involved. That last one, Luc said, is what differentiates you from a competitor.
+p: What struck me most was not the method. It was the story: where they started, the path they took, and the difference it made for their customers and their organisation. And it took me back to my own path, eighteen years in a global payments organisation that started for me in Brussels, and to the approach that guided me throughout: Total Quality Management.
+h3: From 300 to 90 kilometres an hour
+p: I came from telecoms, from the world of customer support: front line, second line, back office, turnaround times, priorities, incident management. Joining my new team felt like driving at 300 kilometres an hour and suddenly turning onto a national road limited to 90. Everything was in slow motion.
+p: When I asked about data, about quality, about how we monitored our work, I always got the same answer: "We're not a call centre. We're a back office operation."
+p: That sentence explained everything: the backlog, the low satisfaction, the frustrated clients. The team was disconnected from the reality of the people it served. It needed an electroshock, a moment where everyone realised that customer service exists to serve customers. In the eyes of the client, we are the company. Failing to help them is failing the company and damaging the brand.
+h3: One indicator for everyone
+p: TQM starts from a simple principle: quality is judged by the customer, at the end of the chain. So we chose one single indicator to show whether we were doing the right thing: customer satisfaction.
+p: Then you work backwards. You go down the line and look at your processes, your deliverables, your friction points, everything that makes no sense or does nothing for the client. And you fix it. In the end, everything comes back to the customer.
+h3: The hardest part: the people who never see the client
+p: The front line feels the client's frustration and impatience every day. The second and third lines, focused on systems, processes or administration, don't. Speed of resolution and satisfaction are simply not part of their day.
+p: That gap is where most service organisations fail. Every team is a link in the chain, and the client only feels the weakest one. So customer satisfaction has to become one objective for the entire company, an objective everyone is judged on, not just the service team.
+h3: Data first, then the story
+p: Getting there takes time and a lot of effort. You need accurate data on satisfaction and frustration, and you need to know where the friction comes from: the service given by a person, the product itself, or the process. With that, you can build a strong story and take it to leadership.
+p: It took us a little more than five years before customer satisfaction became a corporate objective for the technology and engineering teams, aligned with customer service.
+h3: Give the front line the leverage
+p: Even that was not enough. The next step was to let the people who own the client relationship drive priorities across the whole organisation.
+p: The priority model I put in place combined impact and urgency into a score, and that score set the expected resolution time. Then we added a third element: business impact.
+p: Take a client asking for a copy of an archived invoice. Retrieving it usually takes five to seven days, there is no urgency, and it can wait in the queue. Now imagine the same client says a judge has asked for those invoices in court this week. Same request, completely different priority. Only the people talking to the client can see that, so they must be able to override the score, and the whole organisation must deliver on it.
+h3: B2B has emotions too. They just show up later.
+p: What people tend to forget in B2B is that the company behind your client has its own customers waiting for a solution. And behind that company there is a person: the operations manager, the card scheme manager, the one who carries the problem every day.
+p: We are all human. We want a frictionless experience in everything we do, in private as at work. An operations manager who lives with stress and sleepless nights, fighting every day to get the level of service they were promised, will not forget it.
+p: In B2C, the emotion shows immediately. In B2B, it is held back by a contract, and it comes out at renewal time. That is when the person who suffered gets a vote, and that is when you lose the client to a competitor.
+h3: Where the road led
+p: Over those eighteen years, the journey was the same one, again and again: moving a team from a back office mindset to a customer service that is sharp, close to its clients, available around the clock, and focused on giving them the best service possible.
+p: Today the conversation is all about AI and automation. They are powerful, but automation without a quality chain only makes the weakest link faster. Luc is right that emotion is what differentiates you. TQM is how you make sure every link in the organisation earns it.

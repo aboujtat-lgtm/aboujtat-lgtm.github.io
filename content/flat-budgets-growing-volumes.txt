@@ -1,0 +1,26 @@
+title: Flat budgets, growing volumes: stop cutting the wrong thing
+date: 2026-11-08
+slug: flat-budgets-growing-volumes
+url: https://www.linkedin.com/pulse/flat-budgets-growing-volumes-stop-cutting-wrong-thing-ali-boujtat-gfh4e/
+cover: https://media.licdn.com/dms/image/v2/D4E12AQF-NWaEZPGqRw/article-cover_image-shrink_720_1280/B4EaG7UBT3HwAQ-/0/1794143950341?e=1798675200&v=beta&t=E6O1OVdRYphrFbmU3IvoIUXPyEVxQR8jgK4Af5h0oaM
+summary: Removing the first line is often the most expensive mistake. Three better moves: reduce the reasons for contact, shift the truly routine to self service, and equip your people.
+keywords: customer service budget, self service, contact reduction, first line support
+---
+p: When case volumes grow and budgets don't, most companies reach for the same lever. They try to remove the first line of support: fewer people answering, more bots in front, longer paths to a human. It looks like the fastest way to protect costs. I think it is often the most expensive mistake they can make.
+p: Most heads of customer service and operations know this equation well. More clients, more products, more regulation, more cases. The same budget, and little room to hire. I've faced it myself, more than once. The traditional answer, more volume means more people, is off the table. What's left is a choice between cutting corners and changing how the work is done.
+p: Changing the work comes down to three moves: reduce, shift and equip.
+h2: Reduce: remove the reasons for contact, not the contacts
+p: The cheapest contact is the one that never needs to happen. Before working on handle time, look at why clients contact you at all. A large share of the volume usually traces back to a handful of causes: a bill that makes no sense, a process that breaks between two teams, a product that doesn't behave the way the client expects.
+p: This is where customer service should feed the product. Every recurring reason for contact is a signal that something upstream needs fixing, and it deserves an owner, not just a queue.
+p: Don't rely on complaints and surveys alone to find these reasons. Silent clients matter as much as the ones who complain, and every interaction holds information about where clients struggle. When budgets are tight, knowing where the real friction sits is what lets you spend each euro where it counts.
+h2: Shift: let clients do the truly routine things themselves
+p: Some requests don't need a person at all. Changing a setting, updating a parameter, checking a status. A good self service option for these is not a cost cutting measure. It is a better experience: faster for the client, and it frees your people for the work that needs them.
+p: The condition is that it works, and that there is always a clear way to reach a human when it doesn't. When self service is designed as a wall, clients feel it immediately. Research by Citizens Advice in the UK found that nearly half of chatbot users said the bot was unhelpful, and 14% gave up on their problem altogether. Those clients don't disappear from your costs. They come back through another channel, or they quietly leave.
+h2: Equip: use technology to make your people better, not fewer
+p: This is where the biggest opportunity sits, and where it is most often missed. AI is mostly discussed as a way to replace the first line. The stronger use is helping employees with their own routine work: finding the right information, summarising a case, preparing the next step, closing the administrative loop. An advisor who doesn't spend half the call searching for an answer serves the client better and handles more.
+p: Equipping people also means thinking about how they grow. When the simplest requests move to self service, the work left for people is harder from day one. Training and coaching have to take that into account, or the savings of today become the capability gap of tomorrow.
+p: And it means leaders who know the field. Decisions made from dashboards alone tend to cut what looks expensive rather than what is actually broken. Leaders who regularly listen to calls and sit with the front line make better choices about where to invest.
+h2: The real choice
+p: Growth without budget forces a choice between treating service as a cost to cut or as an investment to make smarter. When it is a cost, automation becomes a barrier and quality quietly erodes. When it is an investment, technology takes the routine, people take what really matters to the client, and the experience becomes seamless.
+p: The organisations that come out ahead will not be the ones that removed their first line. They will be the ones that equipped it.
+p: If you had to cut tomorrow, would you cut contacts, or the reasons for them?

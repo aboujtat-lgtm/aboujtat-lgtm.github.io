@@ -1,0 +1,42 @@
+title: Your consumers now talk like business clients
+date: 2026-11-19
+slug: consumers-talk-like-business-clients
+url: https://www.linkedin.com/pulse/your-consumers-now-talk-like-business-clients-ali-boujtat-8xfye/
+cover: https://media.licdn.com/dms/image/v2/D4E12AQGj6J8uvSVS_Q/article-cover_image-shrink_720_1280/B4EaH0LqfAJ4AY-/0/1795098061048?e=1798675200&v=beta&t=kGiMsrmBS75juwK_TV1td4CiFd1Wx4nA1uVdtctvyzs
+summary: Consumers now arrive with a first diagnosis from their AI. What business support already knows about evidence, credibility and training, and why scripts now sound like a wall.
+keywords: customer service training, AI and customers, B2B support, quality monitoring
+---
+p: There used to be two kinds of calls.
+p: The first came from a consumer. Please help me, I don't understand what is happening, I don't even know the words for it. The job was to listen, reassure and guide.
+p: The second came from a business client. A professional who knew the systems, arrived with logs, screenshots and transaction references, had already diagnosed the problem and said: this is the issue, fix it. The job was to show, quickly, that you knew as much as they did.
+p: I started on the front line in Belgian telecoms, serving the first kind, and later led global service organisations serving the second. They need different people, different training and different processes.
+p: That line is now blurring. I know this posture well, because I now have it myself. When I need information or support from a company today, I use the tools at my disposal to make a first diagnosis, and I prepare how I will argue my case before I make the call. After years on the other side of that conversation, I find myself behaving exactly like the business clients I used to serve.
+p: I am not alone. More and more consumers ask their AI for a first diagnosis before they contact you. In a survey published this week by Liveops, of 750 American adults who use their own AI for customer service, 60% said it left them better prepared and 52% had quoted a policy or their rights back to the company. They arrive opinionated, with a solution already in mind. Your consumers have started to behave like business clients.
+h3: What business service already knows
+p: In business support, the client is often as expert as the agent, sometimes more. A few lessons follow from that.
+p: <strong>Evidence first.</strong> The client brings proof, so the first person they reach must be able to read it. Reassurance without diagnosis feels like a delay.
+p: <strong>Credibility is earned in the first minutes.</strong> If the agent asks a question the evidence already answers, trust is gone.
+p: <strong>Not every case is equal.</strong> In the organisations I led, we prioritised by impact and urgency, and let the teams closest to the client raise the priority when the business impact was real.
+p: <strong>Specialists are part of the front line.</strong> The hardest cases need people who can go deep, fast, without the client being passed from desk to desk.
+h3: Training: from scripts to diagnosis
+p: Consumer training has long been about products, procedures and tone. Scripts made sense when the client knew less than the agent. To a client who has already read your terms with their AI, a script sounds like a wall.
+p: Training now has to look more like business support training. How to read what the client brings. How to test a diagnosis rather than recite a procedure. How to explain why a policy exists, not only what it says. And how to say "that is not right, and here is why" without losing the client.
+p: When the AI got it wrong, the agent corrects the claim, not the person. Ask what it told them. Separate the general rule the AI knows from the specific account it cannot see. Show the source. Then offer a way forward, because people accept being wrong far more easily when there is somewhere to go next.
+p: And agents need to know their subject more deeply than before. The easy questions no longer reach you. What reaches you is what the AI could not solve.
+h3: Staffing: hire for curiosity
+p: If the client behaves like a professional, the person who answers has to be one too. Empathy remains essential, but it is no longer enough on its own. I would hire for curiosity and the ability to diagnose as much as for warmth: people who want to understand how things work, not only how to calm a conversation down.
+p: That has consequences. Fewer contacts but harder ones means fewer people with more depth. It means paying for that depth, and building a career path that keeps experienced agents close to clients instead of promoting them away as soon as they become good.
+h3: Quality: stop scoring the script
+p: Many consumer quality forms still reward the greeting, the empathy phrase, the correct closing and the handling time. Those measure politeness, not competence.
+p: For a prepared client, I would look at other things. Did the agent engage with what the client brought, or start from zero? Was the diagnosis right? Was the explanation clear enough that the client will not need to check it with their AI again? Was the problem solved, and did it stay solved?
+p: I expect handling time to go up on many contacts, because the simple ones are gone. That is not a drop in productivity. It is a change in the work.
+h3: Processes: built for evidence
+p: Most consumer journeys are designed for someone who needs to be guided step by step. A prepared client experiences that as an obstacle course.
+p: Three changes matter. Intake should accept evidence, a screenshot, a reference, the summary from the client's AI, and carry it forward so nobody asks twice. Routing should follow complexity, so a precise diagnosis reaches someone who can engage with it. And those people need the authority to decide, not only to escalate.
+h3: The client who still needs help
+p: Not every consumer has changed. Many still call because they are lost, less at ease with digital tools, or simply worried. If we redesign everything for the prepared client, they become the new silent clients: they give up, and nobody notices.
+p: So the real skill is recognising, in the first minutes, which client you are speaking to, and switching mode. Guide and reassure one. Engage and prove to the other. Some organisations will do it with separate teams, others by training everyone in both modes.
+p: Either way, the old split between consumer and business service no longer follows the type of contract. It follows the type of conversation.
+h3: Over to you
+p: Is your consumer service still trained for the client who needs help, while more and more of your clients arrive with a diagnosis? How are you preparing your teams for both?
+p: Source: <a href="https://www.globenewswire.com/news-release/2026/11/18/3405801/0/en/60-of-ai-users-feel-more-prepared-for-customer-service-new-liveops-report-finds.html">Liveops, 2026 AI-Empowered Customer Report, press release of 18 November 2026</a>. Survey of 750 US adults who had used their own AI tool for customer service, October 2026.

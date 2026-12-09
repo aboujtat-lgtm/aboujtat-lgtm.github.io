@@ -1,0 +1,30 @@
+title: Cutting cost without cutting service is a sequence, not a lever
+date: 2026-12-07
+slug: cutting-cost-without-cutting-service
+url: https://www.linkedin.com/pulse/cutting-cost-without-service-sequence-lever-ali-boujtat-9ybhe/
+cover: https://media.licdn.com/dms/image/v2/D4E12AQExU-2xh7n_kQ/article-cover_image-shrink_720_1280/B4EaJQgfQmKMAQ-/0/1796647025452?e=1798675200&v=beta&t=1qQjnBdjJ88tjGmqlP8yKLuHYqAIkW6yNXghElKU0Yc
+summary: The savings that last come from pulling the levers in the right order. Define quality first, remove the reasons for contact, map the maturity of the work, move only what is mastered, and invest in the people who keep the hard cases.
+keywords: customer service cost reduction, service operations, offshoring, automation, service quality
+---
+p: Every head of customer service receives the same brief sooner or later: lower the cost, and keep the service.
+p: Most organisations answer it with a single lever: offshore, automate, reduce the first line. In my experience, the savings that last never come from one lever. They come from pulling the levers in the right order.
+p: Over the past two months I have written about several of those levers, one article at a time. Here is how they fit together.
+h3: The sequence
+ol: <strong>Define quality from the client's side, before you touch the cost.</strong> One indicator, judged at the end of the chain, owned by every team and not only by service. And measure how easy you are to work with, not only how fast you answer. Without this baseline you cannot tell a saving from a slow deterioration. <em>(</em><a href="https://www.linkedin.com/pulse/tqm-isnt-old-fashioned-its-what-customer-experience-forgot-boujtat-7tgec/"><em>TQM isn't old fashioned</em></a><em>, </em><a href="https://www.linkedin.com/pulse/best-customer-service-desk-coffee-machine-ali-boujtat-qtlrf/"><em>The best customer service desk is a coffee machine</em></a><em>)</em>
+ol: <strong>Remove the reasons for contact.</strong> The cheapest contact is the one that never happens. Every recurring reason deserves an owner upstream, not just a queue. This is the only saving that also makes clients happier. <em>(</em><a href="https://www.linkedin.com/pulse/flat-budgets-growing-volumes-stop-cutting-wrong-thing-ali-boujtat-gfh4e/"><em>Flat budgets, growing volumes</em></a><em>)</em>
+ol: <strong>Know where each type of work sits.</strong> Complex, standard, mastered or automated. This map tells you what can move and what must stay with your experts. Without it, every decision about location or automation is a guess. <em>(</em><a href="https://www.linkedin.com/pulse/offshoring-strategy-maturity-ali-boujtat-4qffe/"><em>Offshoring is not a strategy. Maturity is.</em></a><em>)</em>
+ol: <strong>Move mastered work to the most efficient place.</strong> Self service for the truly routine, a partner location for what is documented and stable, automation for what is simple and frequent. Each move happens when the signals say the work is ready, not when the budget says so. Accountability never moves. <em>(</em><a href="https://www.linkedin.com/pulse/flat-budgets-growing-volumes-stop-cutting-wrong-thing-ali-boujtat-gfh4e/"><em>Flat budgets</em></a><em>, </em><a href="https://www.linkedin.com/pulse/offshoring-strategy-maturity-ali-boujtat-4qffe/"><em>Offshoring is not a strategy</em></a><em>)</em>
+ol: <strong>Invest in the people who keep the hard work.</strong> Once the simple contacts are gone, what reaches your teams is harder: prepared clients, complex cases, problems that cross departments. Fewer people, more depth, better tools, a real career path. This is where quality is won or lost now. <em>(</em><a href="https://www.linkedin.com/pulse/your-consumers-now-talk-like-business-clients-ali-boujtat-8xfye/"><em>Your consumers now talk like business clients</em></a><em>, </em><a href="https://www.linkedin.com/pulse/stop-asking-whether-ai-take-our-jobs-ask-which-work-should-boujtat-xlape/"><em>Stop asking whether AI will take our jobs</em></a><em>)</em>
+p: Then the cycle starts again. A new product, a new regulation or a new channel arrives as complex work, and it goes back to step one. The sequence is not a project with an end date. It is how a service organisation runs.
+h3: The tempting shortcut: starting at step four
+p: Under pressure, step four is the most tempting place to start. It is the easiest to put on a slide, and the saving shows up in the next budget.
+p: Started there, the sequence runs backwards. Work that was never mastered moves to a new location or into a bot, and comes back as escalations. Contacts that should have been removed are now handled more cheaply, but they are still there. And because nobody defined quality first, nobody can see the damage until a client raises it at renewal.
+p: The saving is real in year one. In year two, part of it returns as rework, escalations and churn.
+p: I am not arguing against offshoring or automation. I have used both, at scale. I am arguing for doing them fourth, not first.
+h3: One page for leadership
+p: A cost programme in service is only credible if leadership can see, every month, that the savings are not borrowed from the client. I would report it on one page, one line per step of the sequence:
+img: https://media.licdn.com/dms/image/v2/D4E12AQH0QDo3GjuMug/article-inline_image-shrink_1000_1488/B4EaJQgoNzKMAI-/0/1796647060848?e=1798675200&v=beta&t=mXBvwyZhShAuwHW8Ps1KnCRfZxGjJqn3rYoBcDbT1nw
+h3: Lean and good are not opposites
+p: The pressure on cost in service will not go away, and it should not. Lean service organisations are often better ones: clearer processes, fewer handoffs, people focused on the work that matters.
+p: What separates a lean organisation from a weakened one is rarely the size of the saving. It is the order in which it was found.
+p: Where does your organisation start when the budget gets tighter?

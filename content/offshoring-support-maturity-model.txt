@@ -1,0 +1,36 @@
+title: Offshoring is not a strategy. Maturity is.
+date: 2026-11-08
+slug: offshoring-support-maturity-model
+url: https://www.linkedin.com/pulse/offshoring-strategy-maturity-ali-boujtat-4qffe/
+cover: https://media.licdn.com/dms/image/v2/D4E12AQF_mVKsPFnLaQ/article-cover_image-shrink_720_1280/B4EaG7YM1hGoAU-/0/1794145046187?e=1798675200&v=beta&t=xZLK9oLAX3tE6s_MyG88-4zMUrH1L9IJTLduZ2YDT6E
+summary: Every type of support goes from complex to standard, mastered and automated. Offshoring is a stage in that lifecycle, not a starting point, and responsibility never moves.
+keywords: customer service offshoring, support maturity model, outsourcing, automation
+---
+p: Sooner or later, most service leaders get the same request: move part of the volume offshore. The logic is simple. Hand a share of the work to a partner who handles it centrally, in one or two locations, at a lower cost per interaction.
+p: The hard part is not the decision to offshore. It is the question that follows: which work do you move, and how do you make sure it stays relevant, qualified and efficient once it has moved?
+p: Get that wrong and the savings disappear quickly. Complex cases bounce back, clients repeat themselves, and your experienced people spend their time fixing what was handed over too early.
+p: In my last article, I argued against cutting the first line. Offshoring done well is not cutting it. It is moving mastered work to the right place.
+p: When I faced this question, I needed a way to answer it that worked across hundreds of products, each at a different stage, with a different level of complexity and a different volume. That is how I came to build what I call the support maturity model.
+h2: Every type of support has a lifecycle
+p: The idea starts from a simple observation: whatever is new is complex. Not necessarily because it is difficult, but because it is unknown. Nobody has mastered it yet.
+p: From there, support goes through four stages:
+p: <strong>Complex.</strong> A new product, a new process, a new type of issue. The answers are not written down yet. This work belongs with your most experienced people, close to the product teams, because every case teaches you something.
+p: <strong>Standard.</strong> The patterns are known. The most common questions have answers, and the process is documented. It still needs judgement, but it no longer needs discovery.
+p: <strong>Mastered.</strong> The process is fully understood and broken down into clear steps, and part of it may already be automated. Someone new to the product, a junior advisor or an offshore team, can follow it step by step and deliver the right outcome.
+p: <strong>Automated.</strong> The work is simple, stable and frequent enough to be automated, so you automate it and move on.
+h2: Where offshoring fits
+p: In this model, offshoring is not a starting point. It is a stage. The work you offshore is work you have already mastered, where the process is clear enough for someone new to the product to deliver it well.
+p: That changes the conversation. Instead of asking "how much can we move offshore?", you ask "what has reached the stage where it can move?". The answer is different for every product, and it changes over time.
+p: It also gives the offshore team a real role. Once a support type is handled offshore and has become simple and stable, it is the natural candidate for the next step, automation.
+p: One thing never moves: responsibility. The client should never feel that part of the service has been offshored. The head of customer service remains fully accountable for the delivery, whoever handles the case. An offshore team has to work as an extension of your own support, with the same standards, the same training and the same quality monitoring, not as a contracted vendor managing activities at arm's length.
+h2: How work moves from one stage to the next
+p: A support type doesn't move because a target says so. It moves when the signals show it is ready. I looked at four of them: the process is documented end to end, the volume and repetition are high enough to justify the move, quality holds steady over time, and few cases need to be escalated. When all four hold, the work is ready for the next stage.
+p: Moving work forward doesn't mean letting go of it. When a product changes or a new regulation arrives, the work stays where it is, but the team handling it needs additional training, and quality monitoring has to be stepped up until the level of service is back where it should be.
+h2: Why this works
+p: <strong>Control.</strong> You know where each support type sits and what it takes to move it forward.
+p: <strong>Quality.</strong> Complex work stays with experts, and only mastered work moves.
+p: <strong>Progress.</strong> Each step forward frees your experienced people for the next new thing.
+p: Because something new always arrives. A new product, a new regulation, a new channel. The model doesn't remove complexity. It makes sure you deal with it in the right place, and that what you have mastered keeps moving towards the most efficient way to deliver it.
+h2: The question to ask
+p: Every time volumes grow and budgets don't, this is the framework I put on the table. Not "what can we cut?", but "what is ready to move one step forward?".
+p: Do you know where each type of support in your organisation sits on that path?
