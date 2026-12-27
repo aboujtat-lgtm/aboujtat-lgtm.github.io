@@ -6,6 +6,10 @@
 <title>Ali Boujtat | Head of Customer Service and Customer Experience, Brussels</title>
 <meta name="author" content="Ali Boujtat">
 <meta name="msvalidate.01" content="185C4AFE1ECE380489448DA380C9DB71">
+<link rel="alternate" hreflang="en" href="https://aboujtat-lgtm.github.io/">
+<link rel="alternate" hreflang="fr" href="https://aboujtat-lgtm.github.io/fr/">
+<link rel="alternate" hreflang="nl" href="https://aboujtat-lgtm.github.io/nl/">
+<link rel="alternate" hreflang="x-default" href="https://aboujtat-lgtm.github.io/">
 <link rel="canonical" href="https://aboujtat-lgtm.github.io/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ali Boujtat","url":"https://aboujtat-lgtm.github.io/","image":"https://aboujtat-lgtm.github.io/portrait-office.jpg","jobTitle":"Head of Customer Service and Customer Experience","description":"Customer experience and customer service leader with 27 years of experience across five continents, based in Brussels.","email":"mailto:aboujtat@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Brussels","addressCountry":"BE"},"knowsLanguage":["French","English","Dutch","Arabic"],"knowsAbout":["Customer experience","Customer service","Customer operations","Service operations","Service transformation","Incident management","Escalation management","Payments","Banking","Fintech","Contact centre management","Offshoring","Support maturity model","Voice of the customer","Total Quality Management","COPC","ITIL"],"sameAs":["https://www.linkedin.com/in/ali-boujtat-4a90586"]}</script>
 <meta property="og:site_name" content="Ali Boujtat">
@@ -73,6 +77,13 @@ header .wrap { display: flex; justify-content: space-between; align-items: cente
 nav ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; }
 nav a { color: var(--muted); text-decoration: none; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; }
 nav a:hover { color: var(--gold); }
+.wordmark { white-space: nowrap; }
+nav ul { gap: 20px; }
+.lang { display: flex; gap: 12px; margin-left: 24px; }
+.lang a { color: var(--muted); text-decoration: none; font-size: 11px; letter-spacing: .14em; font-weight: 600; }
+.lang a:hover, .lang a[aria-current] { color: var(--gold); }
+@media (max-width: 1240px) { .wordmark span { display: none; } }
+@media (max-width: 1060px) { nav ul { gap: 14px; } nav a { font-size: 11px; letter-spacing: .1em; } .lang { margin-left: 16px; } }
 
 /* Hero: manifesto */
 .hero { position: relative; padding-block: 88px 104px; }
@@ -243,6 +254,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/fr/" hreflang="fr" lang="fr">FR</a><a href="/nl/" hreflang="nl" lang="nl">NL</a></div>
   </div>
 </header>
 
@@ -257,7 +269,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         </div>
         <h1 class="manifesto">For the client, the person who answers <em>is the company.</em></h1>
         <p class="lede">Customer excellence is not a department. It is a leadership decision, and the whole organisation either lives by it or doesn't. These are the convictions I have built over 27 years of leading customer service on five continents, and the ones I write about today.</p>
-        <p class="target">Open to Head of Customer Service, VP Customer Experience and Chief Customer Officer roles, in Belgium, Luxembourg and internationally. Permanent, interim or advisory.</p>
+        <p class="target">Customer service · Customer experience · Service operations · Payments and banking</p>
         <div class="actions">
           <a class="cta" href="#ideas">Read the ideas</a>
           <a class="cta ghost" href="https://www.linkedin.com/in/ali-boujtat-4a90586" target="_blank" rel="noopener">LinkedIn</a>
@@ -566,7 +578,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="rule"></div>
         <div class="prose">
           <p>I started in customer operations at Belgian telecom operators. I then spent more than 17 years in global payments, from supervisor to <strong>Senior Vice President, Global Customer Service</strong>, leading teams across 26 locations on five continents and mentoring more than 40 leaders along the way.</p>
-          <p>Today I'm back in Belgium, looking to bring this to an organisation that takes its customers seriously, as a leader, an advisor or a consultant. The vision matters more to me than the contract.</p>
+          <p>Today I'm back in Belgium, writing about customer excellence and sharing what these years taught me with leaders who take their customers seriously.</p>
         </div>
         <div class="path">
           <div><span class="when">2025 – 2026</span><span>Founder · Agmenta Consulting, Dubai<small>Advised EOL, a 350+ person customer care and IT support company in Belgium and Morocco, on data, operational flows and a strategic growth roadmap</small></span></div>
@@ -588,7 +600,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="label">Contact</div>
         <h2 class="big" style="margin-top:20px">Let's talk about <em>your customers.</em></h2>
         <div class="rule"></div>
-        <p style="color:var(--muted);max-width:46ch;margin:0">For a leadership role, an advisory mission, or simply a conversation about customer excellence.</p>
+        <p style="color:var(--muted);max-width:46ch;margin:0">For an exchange on customer excellence, service operations or anything you have read here.</p>
       </div>
       <div class="c-list">
         <div class="c-item"><div><span class="k">Email</span><span class="v" id="email">aboujtat@gmail.com</span></div><button class="btn" type="button" id="copy-email">Copy</button></div>
@@ -607,6 +619,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 /* ===== POSTS =====
    To add a post, copy one block and fill it in. Newest appear first. */
 const ARTICLES = [
+  { type: "Post", title: "\"Where is my stuff?\" Silence comes back as work", date: "2026-12-17",
+    summary: "Clients rarely quote a ticket number when they are worried, so one unanswered question becomes five tickets. Part of what we call demand is our own silence coming back to us as work.",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7539372693473878016/", tags: ["Customer experience", "Service operations"] },
   { type: "Post", title: "Thank you to the people on the front line", date: "2026-10-09",
     summary: "What front line teams taught me about leadership. Listen before you decide, go and see for yourself, never confuse a quiet client with a happy one.",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7514257490004516864/", tags: ["Leadership", "Customer experience"] },
