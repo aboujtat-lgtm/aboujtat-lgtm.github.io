@@ -1,6 +1,9 @@
 """Builds articles/*.html, articles/index.html, sitemap.xml and .github/covers.txt
 from the plain text articles in content/*.txt. Run from the repository root."""
-import html, json, re, glob, os, datetime
+import html, json, re, glob, os, datetime, runpy
+
+# French and Dutch homepages first
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_lang.py"))
 
 SITE = "https://aboujtat-lgtm.github.io"
 OUT = "articles"
@@ -34,7 +37,7 @@ def parse(path):
     return meta, blocks
 
 arts = [parse(p) for p in glob.glob("content/*.txt")]
-arts.sort(key=lambda a: a[0]["date"], reverse=True)
+arts.sort(key=lambda a: (a[0]["date"], a[0]["slug"]), reverse=True)
 url2slug = {m["url"]: m["slug"] for m, _ in arts}
 
 def localize(h):
@@ -206,6 +209,6 @@ open(f"{OUT}/index.html", "w").write(idx)
 
 open(".github/covers.txt", "w").write("\n".join(f'{m["slug"]} {m["cover"]}' for m, _ in arts) + "\n")
 
-pages = [("/", datetime.date.today().isoformat()), ("/articles/", datetime.date.today().isoformat())] + [(f"/articles/{m['slug']}.html", m["date"]) for m, _ in arts]
+pages = [("/", datetime.date.today().isoformat()), ("/fr/", datetime.date.today().isoformat()), ("/nl/", datetime.date.today().isoformat()), ("/articles/", datetime.date.today().isoformat())] + [(f"/articles/{m['slug']}.html", m["date"]) for m, _ in arts]
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod></url>\n" for p, d in pages) + "</urlset>\n")
 print([m["slug"] for m, _ in arts])
