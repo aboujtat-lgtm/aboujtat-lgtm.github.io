@@ -78,6 +78,10 @@ header .wrap { display: flex; justify-content: space-between; align-items: cente
 nav ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; }
 nav a { color: var(--muted); text-decoration: none; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; }
 nav a:hover { color: var(--gold); }
+/* typography */
+p, li, blockquote { text-wrap: pretty; }
+.sc span { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+@media (max-width: 600px) { html:lang(fr) p, html:lang(nl) p { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4; } }
 .wordmark { white-space: nowrap; }
 nav ul { gap: 20px; }
 .lang { display: flex; gap: 12px; margin-left: 24px; }
@@ -266,11 +270,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div class="hero-inner">
         <div class="who">
           <img class="mini-portrait" src="/office.jpg" alt="Ali Boujtat" width="1400" height="1138">
-          <div class="who-text"><b>Ali Boujtat</b><span>Leider klantervaring · Brussel</span></div>
+          <div class="who-text"><b>Ali Boujtat</b><span>Leider klantervaring · Brussel</span></div>
         </div>
         <h1 class="manifesto">Voor de klant is wie antwoordt <em>het bedrijf.</em></h1>
         <p class="lede">Klantexcellentie is geen afdeling. Het is een keuze van de directie, en de hele organisatie leeft ernaar, of niet. Dit zijn de overtuigingen die ik opbouwde in 27 jaar leiding over klantendiensten op vijf continenten, en waarover ik vandaag schrijf.</p>
-        <p class="target">Klantendienst · Klantervaring · Service operations · Betalingen en bankwezen</p>
+        <p class="target">Klantendienst · Klantervaring · Service operations · Betalingen en bankwezen</p>
         <div class="actions">
           <a class="cta" href="#ideas">Lees de ideeën</a>
           <a class="cta ghost" href="https://www.linkedin.com/in/ali-boujtat-4a90586" target="_blank" rel="noopener">LinkedIn</a>
@@ -345,7 +349,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <article class="thesis">
         <div><div class="label theme">Kwaliteit</div><h3>De oude lessen over kwaliteit <em>winnen nog altijd.</em></h3></div>
         <div class="essay">
-          <p>Klantervaring is een wereld geworden van customer journeys, persona's en nieuwe tools. Allemaal nuttig. Maar de discipline die echt resultaten oplevert, is ouder: Total Quality Management. Eén indicator waarop iedereen beoordeeld wordt. Problemen die bij de wortel aangepakt worden, niet aan de voorkant opgelapt. Een eerstelijn die de bevoegdheid heeft om te handelen. En vergeet in B2B niet dat ook klanten emoties hebben. Die komen gewoon pas boven bij de contractverlenging.</p>
+          <p>Klantervaring is een wereld geworden van customer journeys, persona’s en nieuwe tools. Allemaal nuttig. Maar de discipline die echt resultaten oplevert, is ouder: Total Quality Management. Eén indicator waarop iedereen beoordeeld wordt. Problemen die bij de wortel aangepakt worden, niet aan de voorkant opgelapt. Een eerstelijn die de bevoegdheid heeft om te handelen. En vergeet in B2B niet dat ook klanten emoties hebben. Die komen gewoon pas boven bij de contractverlenging.</p>
           <a class="src" href="/articles/tqm-customer-experience.html">Lees het artikel</a>
         </div>
       </article>
@@ -375,13 +379,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="label">Leiderschap</div>
         <h2 class="big" style="margin-top:20px">Hoe ik <em>mensen leid</em></h2>
         <div class="rule"></div>
-        <p>Ik was niet altijd de leider die ik vandaag ben. Jarenlang zeiden mijn evaluaties hetzelfde: ik ging snel, droeg te veel zelf en nam mensen niet altijd mee. Sommige teamleden en collega's vonden het moeilijk om met mij samen te werken, en ze zeiden het. Toen heb ik dat ernstig genomen. Ik nam een gedemotiveerd team over dat zijn manager kwijt was, investeerde mijn eigen tijd om het vertrouwen te herstellen, en leerde luisteren voor ik duwde. In mijn volgende evaluatie schreef mijn manager dat mijn team, mijn collega's en mijn directie mij allemaal vertrouwden. Die verandering heeft sindsdien bepaald hoe ik leiding geef.</p>
+        <p>Ik was niet altijd de leider die ik vandaag ben. Jarenlang zeiden mijn evaluaties hetzelfde: ik ging snel, droeg te veel zelf en nam mensen niet altijd mee. Sommige teamleden en collega’s vonden het moeilijk om met mij samen te werken, en ze zeiden het. Toen heb ik dat ernstig genomen. Ik nam een gedemotiveerd team over dat zijn manager kwijt was, investeerde mijn eigen tijd om het vertrouwen te herstellen, en leerde luisteren voor ik duwde. In mijn volgende evaluatie schreef mijn manager dat mijn team, mijn collega’s en mijn directie mij allemaal vertrouwden. Die verandering heeft sindsdien bepaald hoe ik leiding geef.</p>
       </div>
 
       <article class="thesis">
         <div><div class="label theme">Vertrouwen</div><h3>Vertrouwen verdien je, <em>het komt niet met de titel.</em></h3></div>
         <div class="essay">
-          <p>Het komt van beloftes nakomen, bereikbaar zijn en mensen de waarheid vertellen, goed of slecht. Een collega vatte samen wat hij het meest waardeerde: "Als manager is hij altijd bereikbaar."</p>
+          <p>Het komt van beloftes nakomen, bereikbaar zijn en mensen de waarheid vertellen, goed of slecht. Een collega vatte samen wat hij het meest waardeerde: “Als manager is hij altijd bereikbaar.”</p>
         </div>
       </article>
 
@@ -403,7 +407,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div><div class="label theme">Groei</div><h3>Een leider meet je af aan <em>wie rond hem doorgroeit.</em></h3></div>
         <div class="essay">
           <p>Mentorschap lag me altijd na aan het hart, omdat het aansluit bij wat ik het belangrijkst vind: als je iemand verlaat, laat hem dan beter achter dan voor je hem leerde kennen. Ik doe me niet voor als een gids die alles weet. Maar met mijn ervaring, mijn mensenkennis en mijn betrokkenheid bij het werk zag ik meestal waar iemand worstelde en waar hij sterk was. Dan hielp ik hem veranderen wat hem tegenhield, of moedigde ik hem aan om te blijven doen waar hij goed in was.</p>
-          <p>Ik was officieel mentor van meer dan 40 high potentials. Bijna allemaal groeiden ze door, sommigen tot director en vice president. Mensen uit mijn teams wonnen ook de President's award van het bedrijf en stroomden door naar functies zoals compliance lead voor een nationaal betaalsysteem.</p>
+          <p>Ik was officieel mentor van meer dan 40 high potentials. Bijna allemaal groeiden ze door, sommigen tot director en vice president. Mensen uit mijn teams wonnen ook de President’s award van het bedrijf en stroomden door naar functies zoals compliance lead voor een nationaal betaalsysteem.</p>
         </div>
       </article>
 
@@ -416,14 +420,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
       <h3 class="sub ach-head">Wat anderen zeggen</h3>
       <div class="convos">
-        <div class="convo"><span class="ctx"><b>Feedback van een collega</b></span><blockquote>"Ali is erg gepassioneerd, en dat maakt mij gepassioneerd!"</blockquote></div>
-        <div class="convo"><span class="ctx"><b>Feedback van een collega</b></span><blockquote>"Geeft oprecht om zijn medewerkers en collega's."</blockquote></div>
-        <div class="convo"><span class="ctx"><b>Evaluatie door de manager</b></span><blockquote>"Ali wordt erg gerespecteerd door zijn team en collega's. Hij krijgt altijd hoge managementscores."</blockquote></div>
+        <div class="convo"><span class="ctx"><b>Feedback van een collega</b></span><blockquote>“Ali is erg gepassioneerd, en dat maakt mij gepassioneerd!”</blockquote></div>
+        <div class="convo"><span class="ctx"><b>Feedback van een collega</b></span><blockquote>“Geeft oprecht om zijn medewerkers en collega’s.”</blockquote></div>
+        <div class="convo"><span class="ctx"><b>Evaluatie door de manager</b></span><blockquote>“Ali wordt erg gerespecteerd door zijn team en collega’s. Hij krijgt altijd hoge managementscores.”</blockquote></div>
       </div>
 
       <ul class="ach" style="margin-top:48px">
         <li><span class="k">Betrokkenheid</span><p><strong>83,8%</strong> teambetrokkenheid, tegenover 74,8% voor de volledige technologie- en operationsgroep, het hoogste van de divisie.</p></li>
-        <li><span class="k">360°-evaluatie</span><p>In een 360°-evaluatie plaatsten acht collega's mijn impact op anderen in het <strong>90e percentiel</strong> voor het realiseren van resultaten en in het <strong>83e</strong> voor het ontwikkelen van mensen, vergeleken met zo'n 5.000 managers.</p></li>
+        <li><span class="k">360°-evaluatie</span><p>In een 360°-evaluatie plaatsten acht collega’s mijn impact op anderen in het <strong>90e percentiel</strong> voor het realiseren van resultaten en in het <strong>83e</strong> voor het ontwikkelen van mensen, vergeleken met zo’n 5.000 managers.</p></li>
       </ul>
     </div>
   </section>
@@ -438,29 +442,29 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       </div>
 
       <article class="case">
-        <div><h3>De Europese ondersteuning <em>van nul heropbouwen</em></h3><span class="when">Europa · 2008 tot 2014</span></div>
+        <div><h3>De Europese ondersteuning <em>van nul heropbouwen</em></h3><span class="when">Europa · 2008 tot 2014</span></div>
         <div class="cra">
           <div><h4>Uitdaging</h4><p>Een herstructurering schrapte het volledige Europese B2B-supportteam. Klanten hadden nog altijd antwoorden nodig, en er was geen team meer om ze te geven.</p></div>
           <div><h4>Acties</h4><p>Ik bouwde de functie van nul op en liet ze groeien tot meer dan 70 service managers en escalatiespecialisten. Ik pakte oorzaken aan in plaats van symptomen, en hield leidinggevenden dicht bij de eerstelijn.</p></div>
-          <div><h4>Resultaten</h4><ul><li>NPS 42 → 68</li><li>Tevredenheid 3,0 → 4,5<small>op 5</small></li></ul></div>
+          <div><h4>Resultaten</h4><ul><li>NPS 42 → 68</li><li>Tevredenheid 3,0 → 4,5<small>op 5</small></li></ul></div>
         </div>
       </article>
 
       <article class="case">
         <div><h3>Prioriteit en kwaliteit <em>in de service brengen</em></h3><span class="when">Europa, Midden-Oosten en Afrika · 2014 tot 2017</span></div>
         <div class="cra">
-          <div><h4>Uitdaging</h4><p>Incidenten werden behandeld in volgorde van binnenkomst, ongeacht hun impact op de klant. De cultuur zei "wij zijn een backoffice, geen dienst voor klanten", en het Midden-Oosten en Afrika hadden helemaal geen eigen supportmodel.</p></div>
+          <div><h4>Uitdaging</h4><p>Incidenten werden behandeld in volgorde van binnenkomst, ongeacht hun impact op de klant. De cultuur zei “wij zijn een backoffice, geen dienst voor klanten”, en het Midden-Oosten en Afrika hadden helemaal geen eigen supportmodel.</p></div>
           <div><h4>Acties</h4><p>Ik ontwierp het eerste eigen supportmodel voor het Midden-Oosten en Afrika. Ik bracht de ITIL-prioriteitslogica in de klantendienst: impact en urgentie bepalen het serviceniveau, en klantgerichte teams konden dat aanpassen wanneer de business het vroeg. Het culturele debat won ik door het voorbeeld te geven. In 2017 lanceerde ik Total Quality Management voor de klantendienst en organiseerde ik het Midden-Oosten en Afrika rond vier goedkopere hubs.</p></div>
-          <div><h4>Resultaten</h4><ul><li>Oplossing prioriteit 2: 27 dagen → 8 u</li><li>Prioriteit 1 en 2 gemiddeld: 20 dagen → 3 dagen<small>Midden-Oosten en Afrika, 2017</small></li><li>Oplossing bij eerste contact 65% → 85%</li><li>Tevredenheid 60% → 89%, NPS +21</li></ul></div>
+          <div><h4>Resultaten</h4><ul><li>Oplossing prioriteit 2: 27 dagen → 8 u</li><li>Prioriteit 1 en 2 gemiddeld: 20 dagen → 3 dagen<small>Midden-Oosten en Afrika, 2017</small></li><li>Oplossing bij eerste contact 65% → 85%</li><li>Tevredenheid 60% → 89%, NPS +21</li></ul></div>
         </div>
       </article>
 
       <article class="case">
-        <div><h3>Wereldwijd groeien zonder <em>evenredig mee te groeien</em></h3><span class="when">Wereldwijd · 2018 tot 2024</span></div>
+        <div><h3>Wereldwijd groeien zonder <em>evenredig mee te groeien</em></h3><span class="when">Wereldwijd · 2018 tot 2024</span></div>
         <div class="cra">
           <div><h4>Uitdaging</h4><p>De volumes stegen elk jaar met dubbele cijfers. Aanwerven aan hetzelfde tempo was niet houdbaar, en ook niet het juiste antwoord voor klanten.</p></div>
-          <div><h4>Acties</h4><p>Ik bracht de vijf regio's samen in één wereldwijde B2B-functie, van Europa, het Midden-Oosten en Afrika tot Azië-Pacific, Noord-Amerika en Latijns-Amerika, en voegde ondersteuning per productlijn toe met mensen in elke regio. Ik bouwde een matrixorganisatie van meer dan 600 mensen die producten en diensten ondersteunden. Ik zette in op procesverbetering, selfservice voor klanten, automatisering en offshore partners die opgeleid werden tot onshore kwaliteit, terwijl de teams in de regio's bleven, dicht bij de commerciële leiding en in de taal van de klant. Tijdens de pandemie, met bijna iedereen aan het thuiswerken, gaven we voorrang aan ontevreden klanten.</p></div>
-          <div><h4>Resultaten</h4><ul><li>Tevredenheid 72% → 92%, NPS +15</li><li>Ontevredenheid 23% → 10%<small>2020 tot 2021, delight score tot 85%</small></li><li>42% van de routinevragen geautomatiseerd</li><li>Behandeltijd −32%, doorvoer +45%<small>zonder achteruitgang in service</small></li></ul></div>
+          <div><h4>Acties</h4><p>Ik bracht de vijf regio’s samen in één wereldwijde B2B-functie, van Europa, het Midden-Oosten en Afrika tot Azië-Pacific, Noord-Amerika en Latijns-Amerika, en voegde ondersteuning per productlijn toe met mensen in elke regio. Ik bouwde een matrixorganisatie van meer dan 600 mensen die producten en diensten ondersteunden. Ik zette in op procesverbetering, selfservice voor klanten, automatisering en offshore partners die opgeleid werden tot onshore kwaliteit, terwijl de teams in de regio’s bleven, dicht bij de commerciële leiding en in de taal van de klant. Tijdens de pandemie, met bijna iedereen aan het thuiswerken, gaven we voorrang aan ontevreden klanten.</p></div>
+          <div><h4>Resultaten</h4><ul><li>Tevredenheid 72% → 92%, NPS +15</li><li>Ontevredenheid 23% → 10%<small>2020 tot 2021, delight score tot 85%</small></li><li>42% van de routinevragen geautomatiseerd</li><li>Behandeltijd −32%, doorvoer +45%<small>zonder achteruitgang in service</small></li></ul></div>
         </div>
       </article>
 
@@ -481,7 +485,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <li><span class="k">Acceptatie</span><p>Ik leidde een <strong>optimalisatieprogramma voor acquiring</strong> vanaf 2015 dat de goedkeuringsgraad verhoogde en technische weigeringen verminderde bij grote acquirers in Europa, breidde het uit naar negen markten in het Midden-Oosten en Afrika, en richtte daarna een <strong>toegewijd team voor technische acceptatieoptimalisatie</strong> op.</p></li>
         <li><span class="k">Mensen</span><p>Ik bouwde een EMEA-team van <strong>46 mensen van nul op</strong>, zonder aanwervingsbudget bij de start.</p></li>
         <li><span class="k">Partners</span><p>Ik liet het partnerprogramma groeien van <strong>$834K tot ongeveer $1,1M</strong> omzet in één jaar met meer dan 200 leveranciers, en herlanceerde het als business partnerprogramma.</p></li>
-        <li><span class="k">Standaarden</span><p>Ik standaardiseerde <strong>95% van de serviceprotocollen</strong> wereldwijd en leidde de interne <strong>COPC- en ITIL-</strong> certificeringsprogramma's.</p></li>
+        <li><span class="k">Standaarden</span><p>Ik standaardiseerde <strong>95% van de serviceprotocollen</strong> wereldwijd en leidde de interne <strong>COPC- en ITIL-</strong> certificeringsprogramma’s.</p></li>
         <li><span class="k">Innovatie</span><p>Mede-uitvinder van <strong>Amerikaans octrooi US10565630B2</strong> (toegekend in 2020) voor het opsporen van de grondoorzaken van geweigerde betalingstransacties.</p></li>
       </ul>
     </div>
@@ -516,43 +520,43 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
       <div class="essays">
         <a class="essay-card lead" href="/articles/cutting-cost-without-cutting-service.html">
-          <span class="k">Engelstalig artikel · dec. 2026</span>
+          <span class="k">Engelstalig artikel · dec. 2026</span>
           <h3>Cutting cost without cutting service is a sequence, not a lever</h3>
           <p>Besparingen die blijven, komen van de juiste hefbomen in de juiste volgorde. Eerst kwaliteit definiëren, de redenen voor contact wegnemen, de maturiteit van het werk in kaart brengen, alleen verplaatsen wat beheerst wordt, en investeren in de mensen die de moeilijke dossiers behouden.</p>
           <span class="go">Lees het artikel</span>
         </a>
         <a class="essay-card" href="/articles/ai-jobs-customer-service.html">
-          <span class="k">Engelstalig artikel · dec. 2026</span>
+          <span class="k">Engelstalig artikel · dec. 2026</span>
           <h3>Stop asking whether AI will take our jobs. Ask which work it should take.</h3>
           <p>Angst is vaak de echte reden waarom AI-projecten vastlopen. De job verschuift van volume verwerken naar waarde leveren, en leidinggevenden zijn hun mensen een echt traject verschuldigd naar de specialistenrollen die groeien.</p>
           <span class="go">Lees het artikel</span>
         </a>
         <a class="essay-card" href="/articles/consumers-talk-like-business-clients.html">
-          <span class="k">Engelstalig artikel · nov. 2026</span>
+          <span class="k">Engelstalig artikel · nov. 2026</span>
           <h3>Your consumers now talk like business clients</h3>
           <p>Consumenten komen nu met een eerste diagnose van hun AI. Wat B2B-support al weet over bewijs, geloofwaardigheid en opleiding, en waarom scripts nu klinken als een muur.</p>
           <span class="go">Lees het artikel</span>
         </a>
         <a class="essay-card" href="/articles/offshoring-support-maturity-model.html">
-          <span class="k">Engelstalig artikel · nov. 2026</span>
+          <span class="k">Engelstalig artikel · nov. 2026</span>
           <h3>Offshoring is not a strategy. Maturity is.</h3>
           <p>Elk type ondersteuning evolueert van complex naar standaard, beheerst en geautomatiseerd. Offshoring is een fase in die levenscyclus, geen startpunt, en de verantwoordelijkheid verhuist nooit mee.</p>
           <span class="go">Lees het artikel</span>
         </a>
         <a class="essay-card" href="/articles/flat-budgets-growing-volumes.html">
-          <span class="k">Engelstalig artikel · nov. 2026</span>
+          <span class="k">Engelstalig artikel · nov. 2026</span>
           <h3>Flat budgets, growing volumes: stop cutting the wrong thing</h3>
           <p>De eerstelijn schrappen is vaak de duurste fout. Drie betere zetten: de redenen voor contact verminderen, het echte routinewerk naar selfservice verschuiven, en uw mensen beter uitrusten.</p>
           <span class="go">Lees het artikel</span>
         </a>
         <a class="essay-card" href="/articles/best-customer-service-desk-coffee-machine.html">
-          <span class="k">Engelstalig artikel · okt. 2026</span>
+          <span class="k">Engelstalig artikel · okt. 2026</span>
           <h3>The best customer service desk is a coffee machine</h3>
           <p>Een zakenreis langs onze belangrijkste klanten in een strategische markt, en de les die ik ervan meenam.</p>
           <span class="go">Lees het artikel</span>
         </a>
         <a class="essay-card" href="/articles/tqm-customer-experience.html">
-          <span class="k">Engelstalig artikel · okt. 2026</span>
+          <span class="k">Engelstalig artikel · okt. 2026</span>
           <h3>TQM isn't old fashioned. It's what customer experience forgot.</h3>
           <p>Eén indicator voor iedereen, een eerstelijn met echte slagkracht, en een herinnering dat ook B2B-klanten emoties hebben.</p>
           <span class="go">Lees het artikel</span>
@@ -582,9 +586,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <p>Vandaag ben ik terug in België en schrijf ik over klantexcellentie, om te delen wat deze jaren me leerden met leiders die hun klanten ernstig nemen.</p>
         </div>
         <div class="path">
-          <div><span class="when">2025 – 2026</span><span>Oprichter · Agmenta Consulting, Dubai<small>Advies aan EOL, een bedrijf voor klantenzorg en IT-support met meer dan 350 medewerkers in België en Marokko, over data, operationele flows en een strategische groeiroadmap</small></span></div>
+          <div><span class="when">2025 – 2026</span><span>Oprichter · Agmenta Consulting, Dubai<small>Advies aan EOL, een bedrijf voor klantenzorg en IT-support met meer dan 350 medewerkers in België en Marokko, over data, operationele flows en een strategische groeiroadmap</small></span></div>
           <div><span class="when">2024 – 2026</span><span>Medeoprichter en Chief Operating Officer · Hive Network Real Estate, Dubai<small>Een makelaarsmodel met 100% commissie, gegroeid tot 100 makelaars en AED 14M bruto-omzet in twee jaar</small></span></div>
-          <div><span class="when">2018 – 2024</span><span>Senior Vice President, Global Customer Service · Mastercard<small>Meer dan 600 mensen, 26 locaties, 5 regio's, meer dan 800 producten, jaarbudget boven $50M</small></span></div>
+          <div><span class="when">2018 – 2024</span><span>Senior Vice President, Global Customer Service · Mastercard<small>Meer dan 600 mensen, 26 locaties, 5 regio’s, meer dan 800 producten, jaarbudget boven $50M</small></span></div>
           <div><span class="when">2016 – 2018</span><span>Senior Vice President, Middle East and Africa · Mastercard, Dubai<small>Bouwde de regio uit en leidde de lancering van een mobiel betaalecosysteem</small></span></div>
           <div><span class="when">2014 – 2016</span><span>Vice President, Regional Operations, EMEA · Mastercard<small>Eerste eigen supportmodel voor het Midden-Oosten en Afrika</small></span></div>
           <div><span class="when">2006 – 2014</span><span>Van supervisor tot director, Europa · Mastercard<small>B2B-klantenondersteuning, Academy Europe, regionale operations en technologische ondersteuning</small></span></div>
@@ -613,7 +617,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="year">2026</span> Ali Boujtat</span><span>Klantexcellentie · Leiderschap · Service operations</span></div>
+  <div class="wrap"><span>© <span id="year">2026</span> Ali Boujtat</span><span>Klantexcellentie · Leiderschap · Service operations</span></div>
 </footer>
 
 <script>

@@ -77,6 +77,10 @@ header .wrap { display: flex; justify-content: space-between; align-items: cente
 nav ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; }
 nav a { color: var(--muted); text-decoration: none; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; }
 nav a:hover { color: var(--gold); }
+/* typography */
+p, li, blockquote { text-wrap: pretty; }
+.sc span { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+@media (max-width: 600px) { html:lang(fr) p, html:lang(nl) p { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4; } }
 .wordmark { white-space: nowrap; }
 nav ul { gap: 20px; }
 .lang { display: flex; gap: 12px; margin-left: 24px; }
@@ -265,11 +269,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div class="hero-inner">
         <div class="who">
           <img class="mini-portrait" src="office.jpg" alt="Ali Boujtat" width="1400" height="1138">
-          <div class="who-text"><b>Ali Boujtat</b><span>Customer experience leader · Brussels</span></div>
+          <div class="who-text"><b>Ali Boujtat</b><span>Customer experience leader · Brussels</span></div>
         </div>
         <h1 class="manifesto">For the client, the person who answers <em>is the company.</em></h1>
-        <p class="lede">Customer excellence is not a department. It is a leadership decision, and the whole organisation either lives by it or doesn't. These are the convictions I have built over 27 years of leading customer service on five continents, and the ones I write about today.</p>
-        <p class="target">Customer service · Customer experience · Service operations · Payments and banking</p>
+        <p class="lede">Customer excellence is not a department. It is a leadership decision, and the whole organisation either lives by it or doesn’t. These are the convictions I have built over 27 years of leading customer service on five continents, and the ones I write about today.</p>
+        <p class="target">Customer service · Customer experience · Service operations · Payments and banking</p>
         <div class="actions">
           <a class="cta" href="#ideas">Read the ideas</a>
           <a class="cta ghost" href="https://www.linkedin.com/in/ali-boujtat-4a90586" target="_blank" rel="noopener">LinkedIn</a>
@@ -309,14 +313,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <article class="thesis">
         <div><div class="label theme">Listening</div><h3>Never confuse a quiet client <em>with a happy one.</em></h3></div>
         <div class="essay">
-          <p>Most companies measure satisfaction through the small group of clients who answer surveys, and then make decisions as if that group spoke for everyone. It doesn't. The client who is quietly unhappy rarely tells you. They lower their usage, delay a renewal, or simply leave, and by the time it shows in the numbers the decision was made months ago.</p>
+          <p>Most companies measure satisfaction through the small group of clients who answer surveys, and then make decisions as if that group spoke for everyone. It doesn’t. The client who is quietly unhappy rarely tells you. They lower their usage, delay a renewal, or simply leave, and by the time it shows in the numbers the decision was made months ago.</p>
           <p>The truth is already inside the company. It sits in every call, every email, every escalation, every case that was reopened. Leaders who learn to read that unsolicited signal see problems while they are still small. We did it years ago with speech and text analytics running on every interaction, reading tone, frustration and satisfaction. AI makes that far easier today.</p>
           <a class="src" href="https://www.linkedin.com/feed/update/urn:li:activity:7514257490004516864/" target="_blank" rel="noopener">Related post ↗</a>
         </div>
       </article>
 
       <article class="thesis">
-        <div><div class="label theme">Leadership</div><h3>You can't lead a front line <em>you have never stood on.</em></h3></div>
+        <div><div class="label theme">Leadership</div><h3>You can’t lead a front line <em>you have never stood on.</em></h3></div>
         <div class="essay">
           <p>Dashboards are useful, but they are a translation of reality, and something is always lost in translation. A manager who has spent a month answering clients reads the same dashboard very differently. They know what a long hold time feels like on the other end of the line, and what it costs the agent who has to absorb the frustration.</p>
           <p>That is why every leader in my organisations, me first, spent 30 days in client facing support, and why I met every person in my organisation one to one at least once a year, across 21 countries. It was never a gesture. It changed the quality of decisions, made empathy concrete, and earned a kind of respect from teams that no title can buy.</p>
@@ -324,9 +328,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       </article>
 
       <article class="thesis">
-        <div><div class="label theme">Ownership</div><h3>Customer experience is <em>everyone's job, or nobody's.</em></h3></div>
+        <div><div class="label theme">Ownership</div><h3>Customer experience is <em>everyone’s job, or nobody’s.</em></h3></div>
         <div class="essay">
-          <p>Customer service is where a company's decisions come to be paid for. A pricing rule, a compliance check, a system limit, a handover between two teams: each one makes sense on its own, and the client lives the sum of all of them. The contact centre is simply the first place that sum shows up, and blaming the front line for it is like blaming the thermometer for the fever.</p>
+          <p>Customer service is where a company’s decisions come to be paid for. A pricing rule, a compliance check, a system limit, a handover between two teams: each one makes sense on its own, and the client lives the sum of all of them. The contact centre is simply the first place that sum shows up, and blaming the front line for it is like blaming the thermometer for the fever.</p>
           <p>So I set customer satisfaction as one objective for the whole company and work backwards from it, through processes, handovers and friction points, until engineering, systems and admin teams share the same focus as the people answering the phone. It takes years, not quarters. It is also the only approach I have seen work.</p>
           <a class="src" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7516205645516132352/?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7516205645516132352%2C7516428765976170496%29" target="_blank" rel="noopener">Related discussion ↗</a>
         </div>
@@ -374,7 +378,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="label">Leadership</div>
         <h2 class="big" style="margin-top:20px">How I lead <em>people</em></h2>
         <div class="rule"></div>
-        <p>I wasn't always the leader I am today. For years my reviews said the same thing: I moved fast, carried too much myself and didn't always bring people with me. Some of my team and peers found me hard to work with, and they said so. Then I took that seriously. I took over a demotivated team that had lost its manager, spent my own time rebuilding its trust, and learned to listen before pushing. In my next review, my manager wrote that my team, my peers and my management all trusted me. That change shaped how I've led ever since.</p>
+        <p>I wasn’t always the leader I am today. For years my reviews said the same thing: I moved fast, carried too much myself and didn’t always bring people with me. Some of my team and peers found me hard to work with, and they said so. Then I took that seriously. I took over a demotivated team that had lost its manager, spent my own time rebuilding its trust, and learned to listen before pushing. In my next review, my manager wrote that my team, my peers and my management all trusted me. That change shaped how I’ve led ever since.</p>
       </div>
 
       <article class="thesis">
@@ -385,31 +389,31 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       </article>
 
       <article class="thesis">
-        <div><div class="label theme">Decisions</div><h3>Bring people with you, <em>even when it's slower.</em></h3></div>
+        <div><div class="label theme">Decisions</div><h3>Bring people with you, <em>even when it’s slower.</em></h3></div>
         <div class="essay">
-          <p>My instinct is to decide quickly. I've learned to slow down and involve the people who will live with the decision. More than once they've shown me I was wrong, and the outcome was better for it.</p>
+          <p>My instinct is to decide quickly. I’ve learned to slow down and involve the people who will live with the decision. More than once they’ve shown me I was wrong, and the outcome was better for it.</p>
         </div>
       </article>
 
       <article class="thesis">
         <div><div class="label theme">Mistakes</div><h3>When something fails, <em>the blame is mine.</em></h3></div>
         <div class="essay">
-          <p>I own the failures of my team publicly and fix them with the team privately. Teams that aren't afraid of blame stop pointing fingers and start solving problems.</p>
+          <p>I own the failures of my team publicly and fix them with the team privately. Teams that aren’t afraid of blame stop pointing fingers and start solving problems.</p>
         </div>
       </article>
 
       <article class="thesis">
         <div><div class="label theme">Growth</div><h3>A leader is measured by <em>who rises around him.</em></h3></div>
         <div class="essay">
-          <p>Mentoring has always been close to my heart, because it connects with what I value most: when you leave someone, leave them better than they were before you met them. I don't pretend to be a guide who knows everything. But with my experience, my understanding of people and my hands-on involvement in the work, I could usually see where someone was struggling and where they were strong. Then I either helped them change what was holding them back, or encouraged them to keep doing what they did well.</p>
-          <p>I was an official mentor to more than 40 high-potential employees. Nearly all of them moved up, some to director and vice president level. People from my teams also went on to win the company's President's award and to move into roles like compliance lead for a national payment scheme.</p>
+          <p>Mentoring has always been close to my heart, because it connects with what I value most: when you leave someone, leave them better than they were before you met them. I don’t pretend to be a guide who knows everything. But with my experience, my understanding of people and my hands-on involvement in the work, I could usually see where someone was struggling and where they were strong. Then I either helped them change what was holding them back, or encouraged them to keep doing what they did well.</p>
+          <p>I was an official mentor to more than 40 high-potential employees. Nearly all of them moved up, some to director and vice president level. People from my teams also went on to win the company’s President’s award and to move into roles like compliance lead for a national payment scheme.</p>
         </div>
       </article>
 
       <article class="thesis">
-        <div><div class="label theme">Still learning</div><h3>What I'm <em>still working on.</em></h3></div>
+        <div><div class="label theme">Still learning</div><h3>What I’m <em>still working on.</em></h3></div>
         <div class="essay">
-          <p>Delegating more and taking a breath before answering an objection. Both have improved a lot, but I'd be lying if I said they're finished.</p>
+          <p>Delegating more and taking a breath before answering an objection. Both have improved a lot, but I’d be lying if I said they’re finished.</p>
         </div>
       </article>
 
@@ -417,7 +421,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div class="convos">
         <div class="convo"><span class="ctx"><b>Colleague feedback</b></span><blockquote>"Ali is very passionate, and that makes me passionate!"</blockquote></div>
         <div class="convo"><span class="ctx"><b>Colleague feedback</b></span><blockquote>"Genuinely cares for his employees &amp; colleagues."</blockquote></div>
-        <div class="convo"><span class="ctx"><b>Manager's review</b></span><blockquote>"Ali is very well respected by his team and peers. He always receives high management scores."</blockquote></div>
+        <div class="convo"><span class="ctx"><b>Manager’s review</b></span><blockquote>"Ali is very well respected by his team and peers. He always receives high management scores."</blockquote></div>
       </div>
 
       <ul class="ach" style="margin-top:48px">
@@ -437,11 +441,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       </div>
 
       <article class="case">
-        <div><h3>Rebuilding European support <em>from zero</em></h3><span class="when">Europe · 2008 to 2014</span></div>
+        <div><h3>Rebuilding European support <em>from zero</em></h3><span class="when">Europe · 2008 to 2014</span></div>
         <div class="cra">
           <div><h4>Challenge</h4><p>A restructuring ended the entire European B2B support team. Clients still needed answers, and there was no team left to give them.</p></div>
           <div><h4>Actions</h4><p>Rebuilt the function from scratch and grew it to more than 70 service managers and escalation specialists. Went after root causes rather than symptoms, and kept leaders close to the front line.</p></div>
-          <div><h4>Results</h4><ul><li>NPS 42 → 68</li><li>Satisfaction 3.0 → 4.5<small>out of 5</small></li></ul></div>
+          <div><h4>Results</h4><ul><li>NPS 42 → 68</li><li>Satisfaction 3.0 → 4.5<small>out of 5</small></li></ul></div>
         </div>
       </article>
 
@@ -450,16 +454,16 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="cra">
           <div><h4>Challenge</h4><p>Issues were handled in arrival order, whatever their impact on the client. The culture said "we are a back office, not a service to customers", and the Middle East and Africa had no dedicated support model at all.</p></div>
           <div><h4>Actions</h4><p>Designed the first dedicated support model for the Middle East and Africa. Brought an ITIL priority logic into customer service: impact and urgency set the service level, and client facing teams could override it when the business required. Won the cultural argument by example. In 2017, launched Total Quality Management for the customer service function and organised the Middle East and Africa around four lower cost hubs.</p></div>
-          <div><h4>Results</h4><ul><li>Priority 2 resolution 27 days → 8h</li><li>Priority 1 and 2 average 20 days → 3 days<small>Middle East and Africa, 2017</small></li><li>First contact resolution 65% → 85%</li><li>Satisfaction 60% → 89%, NPS +21</li></ul></div>
+          <div><h4>Results</h4><ul><li>Priority 2 resolution 27 days → 8h</li><li>Priority 1 and 2 average 20 days → 3 days<small>Middle East and Africa, 2017</small></li><li>First contact resolution 65% → 85%</li><li>Satisfaction 60% → 89%, NPS +21</li></ul></div>
         </div>
       </article>
 
       <article class="case">
-        <div><h3>Growing global without <em>growing proportionally</em></h3><span class="when">Global · 2018 to 2024</span></div>
+        <div><h3>Growing global without <em>growing proportionally</em></h3><span class="when">Global · 2018 to 2024</span></div>
         <div class="cra">
           <div><h4>Challenge</h4><p>Volumes grew by double digits every year. Hiring at the same pace was neither sustainable nor the right answer for clients.</p></div>
           <div><h4>Actions</h4><p>Brought all five regions into one global B2B function, from Europe, the Middle East and Africa to Asia Pacific, North America and Latin America, and added product line support with resources in each region. Built a matrix organisation of more than 600 people supporting products and services. Used process improvement, client self service, automation and offshore partners trained to onshore quality, while keeping teams in the regions, close to commercial leaders and in clients' own languages. Through the pandemic, with almost everyone working remotely, we put dissatisfied clients first.</p></div>
-          <div><h4>Results</h4><ul><li>Satisfaction 72% → 92%, NPS +15</li><li>Dissatisfaction 23% → 10%<small>2020 to 2021, delight score up to 85%</small></li><li>42% of routine inquiries automated</li><li>Handling time −32%, throughput +45%<small>with no drop in service</small></li></ul></div>
+          <div><h4>Results</h4><ul><li>Satisfaction 72% → 92%, NPS +15</li><li>Dissatisfaction 23% → 10%<small>2020 to 2021, delight score up to 85%</small></li><li>42% of routine inquiries automated</li><li>Handling time −32%, throughput +45%<small>with no drop in service</small></li></ul></div>
         </div>
       </article>
 
@@ -476,7 +480,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <ul class="ach">
         <li><span class="k">Turnaround</span><p>Took <strong>Academy Europe</strong> from loss making to a profitable business line, with a <strong>400% rise</strong> in annual profitability. The model was adopted by every region.</p></li>
         <li><span class="k">Regulatory</span><p>Represented the company with the <strong>Russian regulator and NSPK</strong> after the 2014 sanctions, keeping service running under new local regulation.</p></li>
-        <li><span class="k">Ecosystems</span><p>Coordinated the <strong>country by country launch</strong> of a major technology manufacturer's mobile payment system across the Middle East and Africa.</p></li>
+        <li><span class="k">Ecosystems</span><p>Coordinated the <strong>country by country launch</strong> of a major technology manufacturer’s mobile payment system across the Middle East and Africa.</p></li>
         <li><span class="k">Acceptance</span><p>Ran an <strong>acquiring optimisation programme</strong> from 2015 that raised approval rates and cut technical declines with major acquirers in Europe, extended it to nine Middle East and Africa markets, then created a dedicated <strong>acceptance technical optimisation team</strong>.</p></li>
         <li><span class="k">People</span><p>Built an EMEA team of <strong>46 people from scratch</strong>, with no hiring budget at the start.</p></li>
         <li><span class="k">Partners</span><p>Grew the partner programme from <strong>$834K to about $1.1M</strong> in revenue in one year with more than 200 vendors, and relaunched it as a business partner programme.</p></li>
@@ -490,7 +494,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="wrap">
       <div class="head">
         <div class="label">For leadership teams</div>
-        <h2 class="big" style="margin-top:20px">Six questions I'd ask <em>your leadership team</em></h2>
+        <h2 class="big" style="margin-top:20px">Six questions I’d ask <em>your leadership team</em></h2>
         <div class="rule"></div>
         <p>The quickest way I know to understand how much an organisation really cares about its customers.</p>
       </div>
@@ -515,44 +519,44 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
       <div class="essays">
         <a class="essay-card lead" href="/articles/cutting-cost-without-cutting-service.html">
-          <span class="k">Article · Dec 2026</span>
+          <span class="k">Article · Dec 2026</span>
           <h3>Cutting cost without cutting service is a sequence, not a lever</h3>
           <p>The savings that last come from pulling the levers in the right order. Define quality first, remove the reasons for contact, map the maturity of the work, move only what is mastered, and invest in the people who keep the hard cases.</p>
           <span class="go">Read the article</span>
         </a>
         <a class="essay-card" href="/articles/ai-jobs-customer-service.html">
-          <span class="k">Article · Dec 2026</span>
+          <span class="k">Article · Dec 2026</span>
           <h3>Stop asking whether AI will take our jobs. Ask which work it should take.</h3>
           <p>Fear is often the real reason AI projects stall. The job moves from handling volume to handling value, and leaders owe their people a real path to the specialist roles that grow.</p>
           <span class="go">Read the article</span>
         </a>
         <a class="essay-card" href="/articles/consumers-talk-like-business-clients.html">
-          <span class="k">Article · Nov 2026</span>
+          <span class="k">Article · Nov 2026</span>
           <h3>Your consumers now talk like business clients</h3>
           <p>Consumers now arrive with a first diagnosis from their AI. What business support already knows about evidence, credibility and training, and why scripts now sound like a wall.</p>
           <span class="go">Read the article</span>
         </a>
         <a class="essay-card" href="/articles/offshoring-support-maturity-model.html">
-          <span class="k">Article · Nov 2026</span>
+          <span class="k">Article · Nov 2026</span>
           <h3>Offshoring is not a strategy. Maturity is.</h3>
           <p>Every type of support goes from complex to standard, mastered and automated. Offshoring is a stage in that lifecycle, not a starting point, and responsibility never moves.</p>
           <span class="go">Read the article</span>
         </a>
         <a class="essay-card" href="/articles/flat-budgets-growing-volumes.html">
-          <span class="k">Article · Nov 2026</span>
+          <span class="k">Article · Nov 2026</span>
           <h3>Flat budgets, growing volumes: stop cutting the wrong thing</h3>
           <p>Removing the first line is often the most expensive mistake. Three better moves: reduce the reasons for contact, shift the truly routine to self service, and equip your people.</p>
           <span class="go">Read the article</span>
         </a>
         <a class="essay-card" href="/articles/best-customer-service-desk-coffee-machine.html">
-          <span class="k">Article · Oct 2026</span>
+          <span class="k">Article · Oct 2026</span>
           <h3>The best customer service desk is a coffee machine</h3>
           <p>A business road trip to our top clients in a strategic market, and the lesson I brought home from it.</p>
           <span class="go">Read the article</span>
         </a>
         <a class="essay-card" href="/articles/tqm-customer-experience.html">
-          <span class="k">Article · Oct 2026</span>
-          <h3>TQM isn't old fashioned. It's what customer experience forgot.</h3>
+          <span class="k">Article · Oct 2026</span>
+          <h3>TQM isn’t old fashioned. It’s what customer experience forgot.</h3>
           <p>One indicator for everyone, a front line with real leverage, and a reminder that B2B clients have emotions too.</p>
           <span class="go">Read the article</span>
         </a>
@@ -578,16 +582,16 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="rule"></div>
         <div class="prose">
           <p>I started in customer operations at Belgian telecom operators. I then spent more than 17 years in global payments, from supervisor to <strong>Senior Vice President, Global Customer Service</strong>, leading teams across 26 locations on five continents and mentoring more than 40 leaders along the way.</p>
-          <p>Today I'm back in Belgium, writing about customer excellence and sharing what these years taught me with leaders who take their customers seriously.</p>
+          <p>Today I’m back in Belgium, writing about customer excellence and sharing what these years taught me with leaders who take their customers seriously.</p>
         </div>
         <div class="path">
-          <div><span class="when">2025 – 2026</span><span>Founder · Agmenta Consulting, Dubai<small>Advised EOL, a 350+ person customer care and IT support company in Belgium and Morocco, on data, operational flows and a strategic growth roadmap</small></span></div>
+          <div><span class="when">2025 – 2026</span><span>Founder · Agmenta Consulting, Dubai<small>Advised EOL, a 350+ person customer care and IT support company in Belgium and Morocco, on data, operational flows and a strategic growth roadmap</small></span></div>
           <div><span class="when">2024 – 2026</span><span>Co-founder and Chief Operating Officer · Hive Network Real Estate, Dubai<small>A 100% commission brokerage model, grown to 100 brokers and AED 14M in gross revenue in two years</small></span></div>
           <div><span class="when">2018 – 2024</span><span>Senior Vice President, Global Customer Service · Mastercard<small>600+ people, 26 locations, 5 regions, 800+ products, annual budget above $50M</small></span></div>
           <div><span class="when">2016 – 2018</span><span>Senior Vice President, Middle East and Africa · Mastercard, Dubai<small>Established the region and led a mobile payment ecosystem launch</small></span></div>
           <div><span class="when">2014 – 2016</span><span>Vice President, Regional Operations, EMEA · Mastercard<small>First dedicated support model for the Middle East and Africa</small></span></div>
           <div><span class="when">2006 – 2014</span><span>Supervisor to Director, Europe · Mastercard<small>B2B Customer Support, Academy Europe, Regional Operations and Technology Support</small></span></div>
-          <div><span class="when">Before 2006</span><span>Proximus · BASE · Orange (Mobistar)</span></div>
+          <div><span class="when">Before 2006</span><span>Proximus · BASE · Orange (Mobistar)</span></div>
           <div><span class="when">Languages</span><span>French · English · Dutch · Arabic</span></div>
         </div>
       </div>
@@ -598,7 +602,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="wrap contact">
       <div>
         <div class="label">Contact</div>
-        <h2 class="big" style="margin-top:20px">Let's talk about <em>your customers.</em></h2>
+        <h2 class="big" style="margin-top:20px">Let’s talk about <em>your customers.</em></h2>
         <div class="rule"></div>
         <p style="color:var(--muted);max-width:46ch;margin:0">For an exchange on customer excellence, service operations or anything you have read here.</p>
       </div>
@@ -612,7 +616,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="year">2026</span> Ali Boujtat</span><span>Customer excellence · Leadership · Service operations</span></div>
+  <div class="wrap"><span>© <span id="year">2026</span> Ali Boujtat</span><span>Customer excellence · Leadership · Service operations</span></div>
 </footer>
 
 <script>
